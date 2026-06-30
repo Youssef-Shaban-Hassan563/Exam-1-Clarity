@@ -1,0 +1,198 @@
+/* ===============  Start Large Screen =============== */
+
+@media screen and (max-width: 1199px) {
+  .dropdown-menu {
+    min-width: 20rem;
+    max-height: 50vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .dropdown-menu[data-bs-popper] {
+    transform: translateX(0);
+  }
+
+  .dropdown-toggle {
+    position: relative;
+  }
+
+  .dropdown-toggle::after {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+
+  .navbar-collapse .buttons {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: auto;
+  }
+
+  .navbar-collapse .buttons button:nth-child(1) {
+    border: 1px solid #d4d4d4;
+    margin-bottom: 10px;
+  }
+
+  .navbar-collapse .buttons button:nth-child(2) {
+    margin-left: 0 !important;
+  }
+
+  .navbar-toggler {
+    border: none;
+    font-weight: bold !important;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+}
+
+/* ===============  End Large Screen =============== */
+
+
+/* ===============  Start Meduim Screen =============== */
+
+@media screen and (max-width: 991px) {
+  .wrraper-image {
+    width: 100% !important;
+    margin: auto;
+  }
+
+  .home-content .buttons .btn {
+    width: 100%;
+  }
+
+  .home-content .buttons .btn:first-child {
+    margin-bottom: 10px;
+  }
+
+  .home-content .buttons .btn:last-child {
+    margin-left: 0 !important;
+  }
+
+  .home-image .top,
+  .home-image .bottom {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border-radius: 10px;
+    position: absolute;
+    color: white;
+  }
+}
+
+/* ===============  End Meduim Screen =============== */
+
+/* ===============  Start Small Screen =============== */
+
+@media screen and (max-width: 767px) {
+  .my-menu-down ul li p {
+    font-size: 10px;
+  }
+
+  .my-menu-down ul li h4 {
+    font-size: 14px !important;
+  }
+
+  .my-menu-down .special a {
+    font-size: 14px;
+  }
+
+  .home-content .analysis span {
+    font-size: 25px;
+  }
+
+  .home-content .analysis p {
+    font-size: 12px;
+  }
+
+  .client-top {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
+  }
+
+  .client-middle p {
+    font-size: 14px;
+  }
+
+  .client-bottom .client-right {
+    display: none;
+  }
+
+  .client-bottom .client-left {
+    width: 100%;
+    text-align: center;
+    flex-direction: column;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .client-bottom h3,
+  .client-bottom p {
+    font-size: 14px !important;
+  }
+
+  .accordion-button.collapsed,
+  .accordion-button:not(.collapsed) {
+    font-size: 16px;
+  }
+
+  .accordion p {
+    font-size: 14px;
+  }
+
+  .contact-btn {
+    font-size: 14px;
+  }
+
+  .form-check-label {
+    font-size: 12px;
+  }
+
+  #footer .footer-top {
+    gap: 20px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+}
+
+/* ===============  End Small Screen =============== */
+
+/* ===============  Start Extra Small Screen =============== */
+
+@media screen and (max-width: 576px) {
+
+  .home-content .description,
+  #services .title p,
+  #services .service-card p,
+  #technologies .title p,
+  #clients .title p,
+  #questions .title p,
+  #contact .title p {
+    font-size: 14px;
+  }
+
+  .home-content h1 {
+    font-size: 45px;
+  }
+
+  #services .title h2,
+  #technologies .title h2,
+  #clients .title h2,
+  #questions .title h2,
+  #contact .title h2 {
+    font-size: 30px !important;
+  }
+
+  .contact-form h3 {
+    font-size: 18px !important;
+  }
+
+}
+
+/* ===============  End Extra Small Screen =============== */
